@@ -1,0 +1,21 @@
+# TEJAX BIKE RACE
+
+> 3D neon superbike arcade racer by Teja Priyan built with React Three Fiber, Three.js, TypeScript, and synthesized Web Audio.
+
+## Live URLs
+- [Play TEJAX BIKE RACE](https://tejax-bike-race.vercel.app/)
+- [Source Code (GitHub)](https://github.com/TejaPriyan/TEJAX-Bike-Race)
+
+## Core Features
+- **10 Superbikes & Garage Tuning:** Unlock and upgrade engine power, handling, nitro capacity, and liveries across combustion and EV bikes with dynamic aero-tuck rider animation and tip-anchored nitro flames.
+- **3 Neon Circuits:** Closed-loop spline tracks with staggered MotoGP starting grids, HDR floodlights, instanced skyline architecture, and live minimap telemetry.
+- **Dynamic Cameras & Audio:** Chase, nose, and FPV roll-stabilized camera modes paired with zero-asset synthesized Web Audio engine harmonics and turbo/boost SFX.
+- **Controls:** Keyboard (WASD / Arrows + Nitro + Brake), responsive mobile touch buttons, and standard HTML5 Gamepad API support.
+
+## Tech Stack
+- React 18, TypeScript, Vite 6
+- React Three Fiber, Three.js, Drei, Postprocessing
+- Zustand state management, Vitest unit test suite
+
+## Author
+- Teja Priyan — [GitHub](https://github.com/TejaPriyan)
